@@ -1,0 +1,20 @@
+{
+  "subdomain": "proyectozerotrust",
+  "domain": "thedev.me",
+  "email_or_discord": "bermeocarlos589@gmail.com",
+  "github_username": "
+jonatan123cuenca-cpu
+",
+  "description": "A brief description of the purpose of the subdomain",
+
+  "records": {
+    "A":     ["1.0.0.1", "1.0.0.2"],
+    "AAAA":  ["2000:db8::1", "2000:db8::2"],
+    "CNAME": ["d4a2de35-4e90-4e53-a64b-eeb314c78b13.cfargotunnel.com"],
+    "NS":    ["ns1.example.com", "ns2.example.com"],
+    "MX":    ["mail1.example.com","mail2.example.com"],
+    "TXT":   ["v=spf1 include:_spf.example.com ~all"]
+  },
+
+  "proxied": true
+}
